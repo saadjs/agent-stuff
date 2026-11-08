@@ -66,6 +66,8 @@ Use best judgement when processing input.
 
 ## Code Quality References
 
+Prioritize simplicity, modularity, and long-term maintainability. Apply established principles (SOLID, DRY, KISS, separation of concerns, high cohesion, low coupling) and idiomatic patterns for the stack.
+
 Read these reference files as coding standards before reviewing the diff. Apply only the guidance relevant to the changed code, and match each pattern against the diff:
 
 - [Fowler code smells](references/fowler-code-smells.md)
