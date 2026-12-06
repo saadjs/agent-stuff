@@ -6,6 +6,7 @@ Personal configs, scripts, and skills for coding agents.
 
 - `skills/` - Agent skills, each in `skills/<name>/SKILL.md`.
 - `claude/statusline-command.sh` - Claude Code status line. Renders host, cwd, git branch/status, worktree and PR info, session name, model/effort, context usage, prompt cache state and TTL, rate limits with reset times, session cost, and output style.
+- `claude/keybindings.json` - Claude Code keybindings. Shift+Tab raises the effort level and Option+Shift+Tab lowers it, in place of cycling permission modes.
 - `pi/keybindings.json` - Pi keybindings.
 
 ## Installing Skills
